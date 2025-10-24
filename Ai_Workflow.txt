@@ -1,0 +1,33 @@
+AI CODING TOOLS USED
+
+
+TOOLS:
+Grok - Planning and initial code
+Claude AI - Code review and validation
+
+
+WORKFLOW:
+
+
+1. Grok - Planning Phase
+   Prompt: "How to automate login with Playwright and capture JWT from API response?"
+   Result: Got plan of action and approach
+
+2. Grok - Initial Development  
+   Prompt: "Write Playwright script to login and capture JWT from /api/v1/auth/login"
+   Result: Basic working code structure
+
+3. Claude AI - Review & Refinement
+   Prompt: "Does my code fulfill all requirements? [pasted requirements + code]"
+   Result: Confirmed requirements met, made minor improvements
+
+
+CODE BREAKDOWN:
+Grok: ~70% (initial structure, login logic, JWT capture)
+Self-written: ~20% (env setup, testing, debugging)
+Claude AI: ~10% (review, validation, refinements)
+
+
+DECLARATION:
+
+Project completed using AI assistance. I understand code in the final submission.
